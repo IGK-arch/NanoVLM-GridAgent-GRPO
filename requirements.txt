@@ -1,0 +1,12 @@
+minigrid
+gymnasium
+torch
+torchvision
+Pillow
+transformers
+huggingface_hub
+safetensors
+matplotlib
+numpy
+tqdm
+einops
